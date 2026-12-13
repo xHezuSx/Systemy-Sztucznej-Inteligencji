@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\oknoglowne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:oknoglowne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\core\\algorytmzachlannegodopasowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:core\\algorytmzachlannegodopasowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\core\\wynikdopasowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:core\\wynikdopasowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\core\\miaryodleglosci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:core\\miaryodleglosci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\core\\bazaznakow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:core\\bazaznakow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|c:\\users\\user\\desktop\\systemy-sztucznej-inteligencji\\lab3\\consoleapp1\\core\\bitmapaznaku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5771096-D1CB-4046-8204-C4CF24250536}|ConsoleApp1.csproj|solutionrelative:core\\bitmapaznaku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OknoGlowne.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\OknoGlowne.cs",
+              "RelativeDocumentMoniker": "OknoGlowne.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\OknoGlowne.cs",
+              "RelativeToolTip": "OknoGlowne.cs",
+              "ViewState": "AgIAAKMBAAAAAAAAAAAiwLgBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:13:33.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlgorytmZachlannegoDopasowania.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\AlgorytmZachlannegoDopasowania.cs",
+              "RelativeDocumentMoniker": "Core\\AlgorytmZachlannegoDopasowania.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\AlgorytmZachlannegoDopasowania.cs",
+              "RelativeToolTip": "Core\\AlgorytmZachlannegoDopasowania.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAqwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:13:20.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WynikDopasowania.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\WynikDopasowania.cs",
+              "RelativeDocumentMoniker": "Core\\WynikDopasowania.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\WynikDopasowania.cs",
+              "RelativeToolTip": "Core\\WynikDopasowania.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:13:12.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MiaryOdleglosci.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\MiaryOdleglosci.cs",
+              "RelativeDocumentMoniker": "Core\\MiaryOdleglosci.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\MiaryOdleglosci.cs",
+              "RelativeToolTip": "Core\\MiaryOdleglosci.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:13:05.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BazaZnakow.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\BazaZnakow.cs",
+              "RelativeDocumentMoniker": "Core\\BazaZnakow.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\BazaZnakow.cs",
+              "RelativeToolTip": "Core\\BazaZnakow.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:12:55.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BitmapaZnaku.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\BitmapaZnaku.cs",
+              "RelativeDocumentMoniker": "Core\\BitmapaZnaku.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Core\\BitmapaZnaku.cs",
+              "RelativeToolTip": "Core\\BitmapaZnaku.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:12:40.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Systemy-Sztucznej-Inteligencji\\lab3\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:59:02.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
